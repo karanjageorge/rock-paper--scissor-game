@@ -1,0 +1,109 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+}
+
+
+
+/* h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+} */
+
+
+
+body{
+  align-items: center;
+  background-color: #07ac46;
+}
+
+.container{
+  
+  /* align-items: center; */
+  display: grid;
+  
+  
+}
+
+header{
+  justify-items: center;
+  display: flex;
+  background-color: #225515;
+  gap: 20rem;
+ 
+}
+
+.scores{
+  height: 2rem;
+  text-align: center;
+  padding: 0 2rem;
+  display: flex;
+  gap: 2rem;
+
+  
+
+}
+
+
+.gamearea{
+  justify-items: center;
+}
+
+.playbox{
+  justify-items: center;
+  border: #2d2e30;
+  border-style: dotted;
+  width: 10rem;
+  height: auto;
+  margin: 1rem 0;
+  padding: 3rem 2rem;
+  
+}
+
+.displaychoice {
+  font-size: 6rem; /* Increase or decrease as you like */
+  text-align: center;
+  line-height: 1;
+  margin: .6rem auto;
+}
+
+.resultbanner{
+  width: 100%;
+  background-color: #d6e7dd;
+  text-align: center;
+  margin: 1rem 0;
+  padding: 1rem 0;
+}
+
+ 
+
+  
+.options{
+  justify-content: center;
+  display: flex;
+  padding: 1rem;
+  gap: 2rem;
+
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: .7rem 1rem;
+  font-size: 1rem;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #6bc2f5;
+  cursor: pointer;
+  transition: border-color 0.25s;
+  
+
+
+}
+button:hover {
+  border-color: #040625;
+}
+
+

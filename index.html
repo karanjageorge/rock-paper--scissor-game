@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./src/style.css">
+    <script src="./src/script.js" defer></script>
+    <title>paper-scissors</title>
+  </head>
+  <body>
+    <section class="container">
+     <header>
+      <h1> ROCK - PAPER - SCISSORS</h1>
+      <div class="scores">
+        <p>COMPUTER SCORE: <span id="compscore">0</span></p>  
+        <p>PLAYER SCORE: <span id="playerscore">0</span></p> 
+        <p>Round: <span id="rounds">1</span> / 5</p> 
+        
+      </div>
+      
+     </header>
+
+
+      <div class="gamearea">
+        <!-- computer area -->
+          <h1>COMPUTER</h1>
+      <div class="playbox">
+        <div class="displaychoice"  id="compchoice">?</div>
+        
+      </div>
+
+      <div class="resultbanner" id="resultbanner">
+        Make a move!!
+
+      </div>
+
+      <!-- player part -->
+      <h1>PLAYER</h1>
+      <div class="playbox" >
+       <div class="displaychoice" id="playerchoice">?
+
+        </div>
+      </div>
+
+      </div>
+
+      <div class="options">
+       <button onclick="startGame('rock')">✊<br> ROCK</button>
+       <button onclick="startGame('paper')">✋<br> PAPER</button>
+       <button onclick="startGame('scissors')">✌️<br> SCISSORS</button>
+      </div>
+
+      <button id="new-game">New game</button>
+    </section>
+
+
+    
+  
+
+
+  </body>
+</html>
